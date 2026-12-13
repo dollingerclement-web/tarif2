@@ -122,7 +122,7 @@ def calculer_tarif():
         détail_du_calcul=str(0.9) + "* (" +détail_du_calcul + ")"
 
     # Réduction Durée Standard (7 à 15 jours)
-    if 7 <= nuits and nuit <= 15:
+    if 7 <= nuits and nuits <= 15:
         reduction_totale =reduction_totale*0.9
         explications.append("Réduction Séjour long (7-15 jours) : -10%")
         détail_du_calcul=str(0.9) + "* (" +détail_du_calcul + ")"
@@ -151,7 +151,7 @@ def calculer_tarif():
         explications.append(f"Plafond semaine dépassé passage au tarif semaine : 900€ /semaine")
         détail_du_calcul="900=plafond"
 
-    if 7 <= nuits and nuit <= 15 and prix_apres_reduc > 900:
+    if 7 <= nuits and nuits <= 15 and prix_apres_reduc > 900:
         prix_apres_reduc = 900/7*nuits
         explications.append(f"Plafond semaine dépassé passage au tarif semaine : 900€ /semaine")
         détail_du_calcul="900/7* "+ f"{nuits:.2f}"
